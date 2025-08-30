@@ -22,7 +22,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [Add solution URL here](https://github.com/master-x2000/bento)
-- Live Site URL: [Add live site URL here](https://master-x2000/github.io/bento/)
+- Live Site URL: [Add live site URL here](https://master-x2000.github.io/bento/)
 
 ## My process
 
